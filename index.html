@@ -5,6 +5,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Mohammedamin Ebrahim</title>
     <link rel="stylesheet" href="styles.css">
+    <link
+    rel="preload" as="image" href="./images/about-image.WebP" fetchpriority="high">
+    <link
+    rel="preload" as="image" href="./images/sona1122.WebP" fetchpriority="high">
     <script src="https://kit.fontawesome.com/3c92e18aa8.js" crossorigin="anonymous"></script>
 </head>
 <body>
@@ -24,6 +28,9 @@
                     <a href="#portfolio">Portfolio</a>
                     <a href="#contact">Contact</a>
                 </nav>
+                <button id="theme-toggle" aria-label="Switch theme">
+    ☀
+</button>
                 <input type="checkbox" name="" id="menu-toggle">
                 <label for="menu-toggle" class="menu-icon">
                     <i class="fa-solid fa-bars menu-open"></i>
@@ -69,13 +76,17 @@
             </div>
             </div>
             <div class="hero-right">
-                <div class="hero-image-wrap">
-                    <div class="hero-image-placeholder">
-                        <img src="images/sona1122.jpg" alt="My Profile">
-                    </div>
-
-                </div>
-            </div>
+    <div class="hero-image-wrap">
+        <div class="hero-image-placeholder">
+            <img
+                src="./images/sona1122.WebP"
+                alt="Mohammedamin Ebrahim"
+                fetchpriority="high"
+                decoding="async"
+            >
+        </div>
+        </div>
+        </div>
         </section>
         <section>
             <div class="horizontal-scroll">
@@ -127,19 +138,33 @@
             </div>
         </section>
         <section class="about-section" id="about">
-            <div class="about-left">
-                <div class="image-wrap">
-                    <div class="about-image-placeholder">
-                       
-                    </div>
-                </div>
-            </div>
-            <div class="about-right">
-                <h5>About Me</h5>
-                <h2>Who is Mohammedamin Ebrahim?</h2>
-                <p>I am Mohammedamin Ebrahim, a passionate Full-Stack Web Developer, React & Node.js developer, and Video Editor from Ethiopia. I enjoy building modern, responsive, and user-friendly web applications while continuously improving my programming and problem-solving skills. I am committed to learning new technologies, collaborating with others, and creating innovative digital solutions. My goal is to use technology to make a positive impact and grow as a professional software developer.</p>
-            </div>
-        </section>
+    <div class="about-left">
+        <div class="image-wrap">
+            <img
+                src="./images/about-image.WebP"
+                alt="Mohammedamin Ebrahim"
+                class="about-profile-image"
+                fetchpriority="high"
+                decoding="async"
+            >
+        </div>
+    </div>
+
+    <div class="about-right">
+        <h5>About Me</h5>
+        <h2>Who is Mohammedamin Ebrahim?</h2>
+        <p>
+            I am Mohammedamin Ebrahim, a passionate Full-Stack Web Developer,
+            React & Node.js developer, and Video Editor from Ethiopia.
+            I enjoy building modern, responsive, and user-friendly web 
+            applications while continuously improving my programming 
+            and problem-solving skills. I am committed to learning
+            new technologies, collaborating with others, and creating
+            innovative digital solutions. My goal is to use technology
+            to make a positive impact and grow as a professional software developer.
+        </p>
+    </div>
+</section>
         <section class="tools-section">
             <h5>My Favorite Tools</h5>
             <h3>Explore the Tools Behind My Skills</h3>
@@ -232,9 +257,9 @@
                         <h3>Professional Portfolio Website</h3>
                     </div>
                     <div class="card-grid">
-                        <img src="images/Travel-web.png" alt="Travel Website">
-                        <p>Travel Website</p>
-                        <h3>Beautiful Travel Agency Website</h3>
+                        <img src="images/Danbal_Restaurant.jpg" alt="Restaurant Website">
+                        <p>Restaurant Website</p>
+                        <h3>Danbal Restaurant Website</h3>
                     </div>
                 </div>
             </div>
@@ -285,5 +310,6 @@
             <p class="copy">&copy; 2026 Mohammedamin Ebrahim. All rights reserved.</p>
         </footer>
     </main>
+    <script src="script.js"></script>
 </body>
 </html>

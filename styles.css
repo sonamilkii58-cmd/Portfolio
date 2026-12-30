@@ -188,26 +188,32 @@ nav{
         display: block;
         color: #6EA8FE;
     }
-    .hero img{
-       width: 280px; 
-    }
-    .hero .hero-image-wrap{
-        width: 280px;
-        height: 300px;
-        padding: 20px;
-        background-color: #6EA8FE;
-        border-top-left-radius: 50%;
-        border-top-right-radius: 50%;
-    }
-    .hero-image-placeholder{
-        display: flex;
-        justify-content: center;
-        align-items: center;
-    }
-    .hero-right{
-        margin-top: 20px;
-        margin-left: 30px;
-    }
+    .hero img {
+    width: 280px;
+    object-fit: cover;
+    display: block;
+}
+
+.hero .hero-image-wrap {
+    width: 280px;
+    height: 300px;
+    padding: 20px;
+    background-color: #6EA8FE;
+    border-top-left-radius: 50%;
+    border-top-right-radius: 50%;
+    overflow: hidden;
+}
+
+.hero-image-placeholder {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.hero-right {
+    margin-top: 20px;
+    margin-left: 30px;
+}
     /*horizontal-scroll design*/
     .horizontal-scroll{
       background-color: #2563EB;
@@ -264,32 +270,38 @@ nav{
         margin-bottom: 10px;
     }
     /*About Section design*/
-    .about-section{
-        display: flex;
-        justify-content: center;
-        align-items: center;
-        max-width: 1024px;
-        width: 90%;
-        padding: 30px;
-        margin: 20px auto;
-        background-color: rgba(110, 168, 254, 0.12);
-        border-radius: 50px;
-        gap: 20px;
-    }
-    .image-wrap{
-        width: 240px;
-        height: 240px;
-        background-color: #6EA8FE;
-        border-radius: 50%;
-        overflow: hidden;
-    }
-    .about-image-placeholder{
-        background: url("images/about-image.png") no-repeat center center;
-        background-size: cover;
-        width: 100%;
-        height: 100%;
-        border-radius: 50%;
-    }
+    /* About Section Design */
+
+.about-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    max-width: 1024px;
+    width: 90%;
+    padding: 30px;
+    margin: 20px auto;
+    background-color: rgba(110, 168, 254, 0.12);
+    border-radius: 50px;
+    gap: 20px;
+}
+
+.image-wrap {
+    width: 240px;
+    height: 240px;
+    background-color: #6EA8FE;
+    border-radius: 50%;
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+.about-profile-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 50%;
+    display: block;
+}
     .about-right h5{
         color: #6EA8FE;
         font-size: 16px;
@@ -528,4 +540,312 @@ nav{
     }
     
     }
+
+
+/* ============================= */
+/* THEME BUTTON */
+/* ============================= */
+
+
+/* Theme button - Dark Mode */
+#theme-toggle {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 1px solid #6EA8FE;
+    background-color: transparent;
+    color: white;
+    font-size: 30px;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 0.3s ease;
+}
+
+#theme-toggle:hover {
+    background-color: rgba(110, 168, 254, 0.15);
+}
+
+/* Theme button - Light Mode */
+body.light-mode #theme-toggle {
+    background-color: #FFFFFF;
+    color: #176B50;
+    border: 1px solid #D8D8D0;
+}
+
+body.light-mode #theme-toggle:hover {
+    background-color: #E7EEE8;
+}
+
+
+
+/* ============================= */
+/* LIGHT MODE */
+/* ============================= */
+
+body.light-mode {
+    background: #F7F6F2;
+    color: #1D2A23;
+    transition: background 0.3s ease, color 0.3s ease;
+}
+
+/* General text and links */
+
+body.light-mode a {
+    color: #303B34;
+}
+
+body.light-mode h1,
+body.light-mode h2,
+body.light-mode h3,
+body.light-mode h4,
+body.light-mode h5,
+body.light-mode p {
+    color: #1D2A23;
+}
+
+/* Header */
+
+body.light-mode header {
+    background-color: #F7F6F2;
+    border-bottom: 1px solid #E7E5DE;
+}
+
+body.light-mode nav a:hover {
+    border-bottom-color: #176B50;
+}
+
+/* Theme button */
+
+body.light-mode #theme-toggle {
+    background-color: #FFFFFF;
+    color: #1D2A23;
+    border-color: #E7E5DE;
+}
+
+/* Hero section */
+
+body.light-mode .hero-pill {
+    background-color: #E7EEE8;
+}
+
+body.light-mode .hero-pill span {
+    color: #176B50;
+}
+
+body.light-mode .hero-title span {
+    color: #176B50;
+}
+
+body.light-mode .hero-meta strong {
+    color: #176B50;
+}
+
+body.light-mode .hero-image-wrap {
+    background-color: #176B50;
+}
+
+/* Hero buttons */
+
+body.light-mode .hero-action button {
+    background-color: #176B50;
+    border-color: #176B50;
+}
+
+body.light-mode .hero-action button a {
+    color: #FFFFFF;
+}
+
+body.light-mode .hero-action button:hover {
+    background-color: #12563F;
+}
+
+/* Moving horizontal section */
+
+body.light-mode .horizontal-scroll {
+    background-color: #176B50;
+    border-top-color: #D6E5DC;
+    border-bottom-color: #D6E5DC;
+}
+
+body.light-mode .scroll-content span {
+    color: #FFFFFF;
+}
+
+/* Services section */
+
+body.light-mode .service-header h5 {
+    color: #176B50;
+}
+
+body.light-mode .service-container .card {
+    background-color: #FFFFFF;
+    color: #1D2A23;
+    border: 1px solid #E7E5DE;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.03);
+}
+
+/* About section */
+
+body.light-mode .about-section {
+    background-color: #FFFFFF;
+    border: 1px solid #E7E5DE;
+}
+
+body.light-mode .about-right h5 {
+    color: #176B50;
+}
+
+/* Skills section */
+
+body.light-mode .tools-section h5,
+body.light-mode .tools-section span {
+    color: #176B50;
+}
+
+body.light-mode .scroll-card {
+    background-color: #FFFFFF;
+    border: 1px solid #E7E5DE;
+}
+
+body.light-mode .tools-scroll::-webkit-scrollbar-thumb {
+    background-color: #176B50;
+}
+
+/* Portfolio section */
+
+body.light-mode .section-title h5 {
+    color: #176B50;
+}
+
+body.light-mode .card-container .card-grid {
+    background-color: #FFFFFF;
+    border: 1px solid #E7E5DE;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.03);
+}
+
+body.light-mode .card-container p {
+    background-color: #E7EEE8;
+    color: #176B50;
+}
+
+/* Contact section */
+
+body.light-mode .contact-header h5 {
+    color: #176B50;
+}
+
+body.light-mode .contact-details p {
+    color: #626B64;
+}
+
+body.light-mode .contact-grid {
+    background-color: #FFFFFF;
+    border: 1px solid #E7E5DE;
+}
+
+body.light-mode .contact-form input,
+body.light-mode .contact-form textarea {
+    background-color: #F7F6F2;
+    color: #1D2A23;
+    border: 1px solid #D8D8D0;
+}
+
+body.light-mode .contact-form input::placeholder,
+body.light-mode .contact-form textarea::placeholder {
+    color: #73766F;
+}
+
+body.light-mode .contact-form button {
+    background-color: #176B50;
+    color: #FFFFFF;
+    border: 1px solid #176B50;
+}
+
+body.light-mode .contact-form button:hover {
+    background-color: #12563F;
+}
+
+/* Footer */
+
+body.light-mode .footer-container p,
+body.light-mode .social-media h3 {
+    color: #176B50;
+}
+
+body.light-mode .social-media a:hover {
+    color: #176B50;
+}
+
+body.light-mode footer {
+    border-top: 1px solid #E7E5DE;
+}
+
+body.light-mode footer .copy {
+    color: #73766F;
+}
+
+/* Mobile menu */
+
+body.light-mode .mobile-menu {
+    background-color: #FFFFFF;
+    border: 1px solid #E7E5DE;
+}
+
+body.light-mode .mobile-menu a {
+    color: #1D2A23;
+}
+
+body.light-mode .mobile-menu a:hover {
+    color: #176B50;
+}
+
+body.light-mode .menu-icon {
+    color: #176B50;
+}
+
+/* Smooth color transition */
+
+body,
+header,
+section,
+.card,
+.card-grid,
+.service-container .card,
+.about-section,
+.contact-grid,
+.mobile-menu {
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Mobile theme button */
+
+@media (max-width: 678px) {
+    #theme-toggle {
+        margin-left: auto;
+        margin-right: 10px;
+        flex-shrink: 0;
+    }
+}
+
+
+/* Prevent horizontal scrolling */
+html {
+    width: 100%;
+    overflow-x: hidden;
+    background-color: #071633;
+}
+
+body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+/* Keep background color consistent in light mode */
+body.light-mode,
+body.light-mode html {
+    background-color: #F7F6F2;
+}
 
