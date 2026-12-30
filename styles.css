@@ -21,6 +21,14 @@ body {
     background-size: 28px 28px, cover;
     color: #fff;
 }
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 50px;
+}
+
+section {
+    scroll-margin-top: 50px;
+}
 a{
     text-decoration: none;
     color: whitesmoke;
@@ -28,24 +36,27 @@ a{
     font-size: 18px;
 }
 /*header design*/
-header{
-    background-color: inherit;
+header {
+    background-color: #101A32;
     position: sticky;
-    border-bottom: solid 1px #6EA8FE;
+    top: 0;
+    left: 0;
+    width: 100%;
+    border-bottom: 1px solid #6EA8FE;
     padding: 10px 0;
-    z-index: 20;
-    position: relative;
+    z-index: 1;
 }
-.header-container{
+
+.header-container {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    /*border: white solid 1px;*/
     max-width: 1024px;
     width: 100%;
     margin: 0 auto;
     padding: 0 30px;
     height: 60px;
+    box-sizing: border-box;
 }
 nav{
     display: flex;
@@ -80,19 +91,21 @@ nav{
     nav a:hover{
         border-bottom-color: #2563EB;
     }
-    .mobile-menu{
-        display: flex;
-        flex-direction: column;
-        position: absolute;
-        background-color: #101A32;
-        top: 83px;
-        left: 0;
-        width: 100%;
-        padding-left: 20px;
-        overflow: hidden;
-        transition: max-height 0.3s ease;
-        max-height: 0;
-    }
+    .mobile-menu {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background-color: #101A32;
+    padding-left: 20px;
+    overflow: hidden;
+    max-height: 0;
+    transition: max-height 0.3s ease;
+    box-sizing: border-box;
+    z-index: 999;
+}
     .mobile-menu a{
         color: whitesmoke;
         display: block;
@@ -833,14 +846,14 @@ section,
 /* Prevent horizontal scrolling */
 html {
     width: 100%;
-    overflow-x: hidden;
+    /* overflow-x: hidden; */
     background-color: #071633;
 }
 
 body {
     width: 100%;
     max-width: 100%;
-    overflow-x: hidden;
+    /* overflow-x: hidden; */
 }
 
 /* Keep background color consistent in light mode */
